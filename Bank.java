@@ -38,5 +38,27 @@ class Bank{
         return res;
     }
   }
+  boolean deposit(double amount){
+    if(amount>0){
+        balance=balance+amount;
+        return true;
+    }
+    else{
+        return false;
+    }
+  }
+  boolean withdraw(double amount){
+    if(amount>0 && balance >= amount){
+        balance=balance-amount;
+        return true;
+    }
+    else{
+        return false;
+    }
+  }
+  double checkBalance(){
+    return balance;
+  }
+  
 
 }
